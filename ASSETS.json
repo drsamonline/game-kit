@@ -63,6 +63,13 @@
       "licence": "own",
       "author": "Dr Sohil Momin",
       "note": "authored for this repository"
+    },
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "authored for this repository"
     }
   ]
 }
