@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="game-kit — The shared game core: a fixed-timestep loop, input, scenes, save/load and maths." width="100%">
+  <img src="assets/readme/card.svg" alt="game-kit: The shared game core: a fixed-timestep loop, input, scenes, save/load and maths." width="100%">
 </p>
 <!-- visual:end -->
 
